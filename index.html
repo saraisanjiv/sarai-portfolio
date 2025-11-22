@@ -1,0 +1,396 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sarai — Data Analyst</title>
+    <meta name="description" content="Portfolio of Sarai — Data Analyst & Auditor turning messy spreadsheets/Excel/Mail/Calls/Data blah blah Etc. into cleaner insights. Explore Skills, dashboards, Experiance, Education, Certifications, Language and contact details." />
+
+    <!-- ✅ Moved Google Font links ABOVE styles.css for smoother font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a href="#top" class="brand">Sanjiv</a>
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
+          <a href="#about" class="nav-link active">About</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteNav">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <a id="top" style="display:block;position:relative;top:0;"></a>
+
+    <!-- ===== HERO ===== -->
+    <main class="hero" id="hero">
+      <!-- Text content moved ABOVE portrait -->
+      <div class="hero-inner">
+        <div class="headline-wrap">
+          <!-- Headline text (kept styling unchanged). This is forced to one line and auto-scales via JS. -->
+          <h1 class="big-title" id="bigTitle">HEY! I'M SARAI</h1>
+          <!-- ADDED: left-subtitle class for exact left-aligned placement below "HEY!" -->
+          <p class="subtitle left-subtitle">
+            I'm a <strong>Data Analyst & Auditor</strong> who turns messy spreadsheets/Excel/Mail/Calls/Data blah blah Etc... into cleaner actionable insights and improves processes along the way.  
+            I question every number, challenge every report, and make sure data tells the truth — even when no one wants to hear it.
+          </p>
+        </div>
+      </div>
+
+      <!-- Portrait (now below the text content) -->
+      <div class="portrait-wrap" id="portraitWrap" aria-hidden="true">
+        <img src="images/portrait.png" alt="Sarai portrait" class="portrait" id="portrait" />
+        <div class="portrait-shadow" id="portraitShadow"></div>
+      </div>
+    </main>
+
+    <!-- ===== ABOUT ===== -->
+  <section id="about" class="reveal about-section">
+    <!-- Title (will be split into words by JS) -->
+    <h2 id="aboutTitle" class="blur-title">About Me</h2>
+
+    <!-- Summary (typewriter) -->
+    <p id="aboutSummary" class="type-text">
+      Apparently, I’m passionate about discovering truth in data — which mostly means explaining to
+      people why their ‘insights’ are just typos with confidence. Still, someone’s got to make the
+      chaos look meaningful.
+    </p>
+  </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="reveal">
+      <h2>Projects/Skills</h2>
+      <p>"Project/Aka my Skills that somehow worked"</p>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <h3>Audit Dashboard</h3>
+          <p>"Audit Dashboard — where numbers confess their sins"</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Data Analytics/Entry</h3>
+          <p>"Because someone’s gotta type all those ‘important’ numbers correctly"</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Insight Explorer</h3>
+          <p>"Hunting insights like they’re rare Pokémon in messy spreadsheets and excel as per KPI/KRA for sure"</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Calls and Mails Audit</h3>
+          <p>"Listening, reading, judging and feedback— the holy quaternity (not that one) of calls and mails audit"</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Team Handling</h3>
+          <p>"Turning a group of talented individuals into an actual functioning team (sometimes)"</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Escalation Management</h3>
+          <p>"Handling issues nobody else wants to touch… with a smile. GRO/PNO/Social Media/Grievance and Yes... RBI"</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Six Sigma (Yellow-Belt)</h3>
+          <p>Yellow Belt in Six Sigma — "officially certified in reducing errors I didn’t even make, which basically means and add up, to spot inefficiency from a mile away… and judge it silently.”</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>CSAT Management</h3>
+          <p>"Turning customer complaints into neat little numbers for management to ignore”</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Business Analytics</h3>
+          <p>"Turning raw numbers into ‘aha!’ moments… or at least something that looks like it.”</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>TNI</h3>
+          <p>"TNI — Basically detective work for employee knowledge (and excuses).”</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Collaboration</h3>
+          <p>"Working together, agreeing sometimes, surviving always.(Civil War)”</p>
+        </article>
+        <article class="project-card reveal">
+          <h3>Training</h3>
+          <p>"Helping people survive their job, one session at a time, Turning ‘Wait, how do I do this?’ into ‘Oh, I get it now… maybe.”</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== ADDITIONAL PORTFOLIO SECTIONS ===== -->
+    <!-- Placed after Projects and before Contact. Uses same 'reveal' class so existing JS will animate. -->
+
+    <!-- SKILLS Learning-->
+    <section id="Skills Learning" class="reveal">
+      <h2>Skills Learning</h2>
+      <p>Core technical skills and tools I'm Learning. I want to Master the ancient art of Excel sorcery, surviving SQL syntax errors, convincing Python to behave, and pretending Power BI visuals came out perfectly on the first try.</p>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <h3>Data Analysis</h3>
+          <p>Exploring data, testing wild guesses, building models, and pretending it’s all part of the plan.</p>
+          <ul>
+            <li>Pandas / NumPy 1%</li>
+            <li>SQL 10%</li>
+            <li>Excel — Advanced formulas & Power Query</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Visualization</h3>
+          <p>Turning messy data into dashboards that don’t give headaches (most of the time).</p>
+          <ul>
+            <li>Tableau / Power BI 25%</li>
+            <li>Matplotlib / Plotly 0%</li>
+            <li>D3 (basic-ally no idea)</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Web Dev/Design</h3>
+          <p>Basically fixing what people “broke” in the browser and calling it creativity</p>
+          <ul>
+            <li>Web Design</li>
+            <li>UX</li>
+            <li>Web Developer</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills-bars" class="reveal">
+  <h2>Skill Progress</h2>
+  <p style="color:var(--muted)">Some skills I’m actively improving (updated dynamically).</p>
+
+  <div class="skill-bar-box">
+
+    <div class="skill">
+      <div class="label">Excel</div>
+      <div class="bar"><div class="fill" data-width="92%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="label">SQL</div>
+      <div class="bar"><div class="fill" data-width="20%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="label">Power BI</div>
+      <div class="bar"><div class="fill" data-width="30%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="label">Python</div>
+      <div class="bar"><div class="fill" data-width="10%"></div></div>
+    </div>
+
+  </div>
+</section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="reveal">
+      <h2>Experience</h2>
+      <p>Selected roles & responsibilities.</p>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <h3>Quality Analyst — Maxicus Pvt. ltd.</h3>
+          <p><strong>2020 — 2023</strong></p>
+          <p>Audit and Compliance dashboards; improved process qaulity reporting accuracy and cut report prep time by 40%.</p>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Quality Analyst — Ison Xperiances pvt. ltd.</h3>
+          <p><strong>2023 — 2025</strong></p>
+          <p>Delivered SL and Quality improvement plans implimanted and supported cross-functional analytics projects.</p>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Data Analyst & QC — Kanan International</h3>
+          <p><strong>Present</strong></p>
+          <p>Internal Audit of departments performance and data analytics to review businuss for suggestions and improvement.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="reveal">
+      <h2>Education</h2>
+      <p>Formal training and Certifications.</p>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <h3>Bachelor of Businuss Management — (MSMT)</h3>
+          <p><strong>2019</strong></p>
+          <p>Officially trained to nod wisely while work scream at me.</p>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Certified Six Sigma</h3>
+          <p><strong>Yellow Belt</strong></p>
+          <p>Six Sigma is a data-driven methodology used to improve processes, reduce errors, and increase efficiency in businesses. The goal is to get as close to zero defects as possible — meaning processes that consistently produce quality results.</p>
+          <ul>
+            Advanced Excel -
+            Design -
+            Define -
+            Measure -
+            Analyze -
+            Improve -
+            Control
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="reveal">
+      <h2>Certifications</h2>
+      <ul style="max-width:760px;margin:0 auto;text-align:left;color:var(--muted);line-height:1.6;">
+        <li>Certified Data Analyst</li>
+        <li>Web Design</li>
+        <li>Six Sigma Certified</li>
+        <li>Auditor by Profession</li>
+      </ul>
+    </section>
+
+    <!-- TOOLS & TECHNOLOGIES -->
+    <section id="tech" class="reveal">
+      <h2>Tools & Technologies</h2>
+      <p>Tools I'm learning to use when delivering projects.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px;">
+        <span style="background:rgba(255,255,255,.03);padding:8px 12px;border-radius:999px;color:var(--white)">Python</span>
+        <span style="background:rgba(255,255,255,.03);padding:8px 12px;border-radius:999px;color:var(--white)">SQL</span>
+        <span style="background:rgba(255,255,255,.03);padding:8px 12px;border-radius:999px;color:var(--white)">Tableau</span>
+        <span style="background:rgba(255,255,255,.03);padding:8px 12px;border-radius:999px;color:var(--white)">Power BI</span>
+        <span style="background:rgba(255,255,255,.03);padding:8px 12px;border-radius:999px;color:var(--white)">Excel</span>
+        <span style="background:rgba(255,255,255,.03);padding:8px 12px;border-radius:999px;color:var(--white)">Git</span>
+      </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section id="languages" class="reveal">
+      <h2>Languages</h2>
+      <p style="color:var(--muted)">Hindi — Native / English — Professional working proficiency / Punjabi — Native / Gujrati — Conversational</p>
+    </section>
+
+    <!-- TESTIMONIALS (optional) -->
+    <section id="testimonials" class="reveal">
+      <h2>Testimonials</h2>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <p><em>"Delivered insights that changed how we prioritize audits — fast, accurate, and easy to act on."</em></p>
+          <p style="color:var(--muted);font-size:13px;margin-top:8px;">— Sohil Vohra - QA Lead, Maxicus</p>
+        </article>
+
+        <article class="project-card reveal">
+          <p><em>"Sarai’s reports helped us find hidden variance and save cost across the process."</em></p>
+          <p style="color:var(--muted);font-size:13px;margin-top:8px;">— Ajay Fatehpara - Process Owner, ISON Xperiances</p>
+        </article>
+
+        <article class="project-card reveal">
+          <p><em>"Give him the authorities and he can show how process should work and what they hide"</em></p>
+          <p style="color:var(--muted);font-size:13px;margin-top:8px;">— Sandeep Ojha - VP, Kanan International</p>
+        </article>
+      </div>
+    </section>
+
+  <!-- ===== CONTACT (updated, safe) ===== -->
+  <!-- ===== CONTACT (artistic edition) ===== -->
+  <section id="contact" class="reveal contact-section">
+    <!-- decorative canvas for soft floating orbs (background animation) -->
+    <canvas id="contactCanvas" aria-hidden="true"></canvas>
+
+    <div class="contact-inner">
+      <h2 class="contact-title">
+        Contact
+        <!-- Hand-drawn style underline -->
+      </h2>
+
+      <!-- Avatar chip (your image + name) -->
+      <div class="avatar-chip" aria-hidden="true">
+        <img src="images/portrait.png" alt="Sanjiv portrait" />
+        <div class="avatar-meta">
+          <div class="name">Sanjiv</div>
+          <div class="role">Data Analyst</div>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: contact cards -->
+        <div class="contact-cards">
+          <div class="contact-card panel-glass">
+            <div class="icon-blob"><span class="dot"></span></div>
+            <div class="meta">
+              <div class="meta-title">Email</div>
+              <a class="meta-link" href="mailto:saraisanjiv@gmail.com">saraisanjiv@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-card panel-glass">
+            <div class="icon-blob"><svg viewBox="0 0 24 24" class="pin" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7zM12 11.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg></div>
+            <div class="meta">
+              <div class="meta-title">Location</div>
+              <div class="meta-text">Amritsir-Punjab, India</div>
+            </div>
+          </div>
+
+          <div class="contact-card panel-glass socials">
+            <div class="icon-blob socials-blob"><span class="dot"></span></div>
+            <div class="meta">
+              <div class="meta-title">Find me</div>
+              <div class="social-links">
+                <a href="https://www.linkedin.com/in/sanjeev-sarai-41b4052a3" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.instagram.com/_sanjiv.kumar" target="_blank" rel="noopener">Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: contact form -->
+        <div class="contact-form-wrap panel-glass">
+          <form id="contactForm" class="contact-form" autocomplete="off">
+            <div class="form-row two-col">
+              <label class="field">
+                <span>Name</span>
+                <input type="text" name="name" id="cf_name" placeholder="Your name" required>
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="email" id="cf_email" placeholder="you@company.com" required>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" id="cf_message" rows="5" placeholder="Brief message or project summary..." required></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary cta-neon" id="sendBtn">
+                <span class="btn-text">Send message</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <button type="button" id="downloadVcard" class="btn ghost">Download vCard</button>
+            </div>
+
+            <p class="form-note">Or open your mail client directly: <a href="mailto:saraisanjiv@gmail.com">saraisanjiv@gmail.com</a></p>
+          </form>
+          <div id="contactToast" class="contact-toast" aria-hidden="true">Message sent — thanks! ✅</div>
+        </div>
+      </div>
+
+      <div class="map-note">
+        <small>Available for remote and on-site work. Time zone: IST (+05:30)</small>
+      </div>
+    </div>
+  </section>
+
+    <script src="js/main.js"></script>
+  </body>
+  </html>
